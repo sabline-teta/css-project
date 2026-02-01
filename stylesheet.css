@@ -1,0 +1,67 @@
+.head{
+	width: 20cm;
+	height: 1.5cm;
+	background-color: lavender;
+	color: black;
+}
+.form{
+	width: 10cm;
+	border: 2px solid lavender;
+	height: 9cm;
+	border-radius: 10px;
+
+	
+
+}
+input{
+	width: 7cm;
+	border: 2px solid lavender;
+	border-radius: 10px;
+	height: 30px;
+}
+button{
+	width: 6cm;
+	border: 2px solid lavenderblush;
+	border-radius: 10px;
+	height: 25px;
+}
+.link{
+
+}
+a{
+	border: 2px solid lavender;
+	width: 2px;
+	border-radius: 5px;
+	text-decoration: none;
+	color: black;
+}
+.disc{
+	background-color: lavender;
+	color: black;
+	width: 10cm;
+	height: 6cm;
+}
+.serv{
+	
+	color: black;
+
+}
+table{
+	border: 2px solid lavender;
+
+}
+tr{
+	border: 2px solid lavender;
+}
+.cont{
+	background-color: lavender;
+	color: black;
+	width: 10cm;
+	height: 6cm;
+}
+.about{
+	background-color: lavender;
+	color: black;
+	width: 15cm;
+	height: 10cm;
+}
